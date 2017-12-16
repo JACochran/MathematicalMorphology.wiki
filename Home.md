@@ -39,3 +39,10 @@ Welcome to the MathematicalMorphology wiki!
 
 
 ## Calculate Arrangement Example
+
+* After having two polygons selected, Click Calculate Arrangement
+
+* Example input:
+  ![Two Star Polygons](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/twoStarPolygons.PNG)
+* Example Output:
+![Arrangement 2 Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/2Starstake%202%20arrangement.PNG)
