@@ -43,6 +43,15 @@ Welcome to the MathematicalMorphology wiki!
 * After having two polygons selected, Click Calculate Arrangement
 
 * Example input:
-  ![Two Star Polygons](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/twoStarPolygons.PNG)
+![Input Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/2StarsInputTake3.PNG)
 * Example Output:
-![Arrangement 2 Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/2Starstake%202%20arrangement.PNG)
+![Arrangement 2 Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/arrangementTwoStarsTake3.PNG)
+
+## Calculate Minkowski Sum Convolution
+
+* After having two polygons selected, Click Calculate Minkowkski Sum Convolution
+* Example input:
+![Input Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/2StarsInputTake3.PNG)
+
+* Example Output:
+![Minkowksi Sum 2 Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/2StarsTake3MinkowskiSumeSolution.PNG)
