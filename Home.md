@@ -47,6 +47,11 @@ Welcome to the MathematicalMorphology wiki!
 * Example Output:
 ![Arrangement 2 Stars](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/arrangementTwoStarsTake3.PNG)
 
+* Side by side example:
+
+![Side by side arrangement](https://github.com/JACochran/MathematicalMorphology/blob/master/MathematicalMorphology/documentation/photos/stars%20arrangement1.PNG)
+
+
 ## Calculate Minkowski Sum Convolution
 
 * After having two polygons selected, Click Calculate Minkowkski Sum Convolution
