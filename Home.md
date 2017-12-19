@@ -3,7 +3,7 @@ Welcome to the MathematicalMorphology wiki!
 
 ## Create The inputs to the equation:
 
-* First create two convex polygons using the Draw button at the top. Click complete when you finished drawing your polygon.
+* First create two polygons using the Draw button at the top. Click complete when you finished drawing your polygon.
 
 * Then check the checkbox "Select Many Features"
 
